@@ -8,225 +8,223 @@
 <title>Happy Birthday EMAAN!</title>
 
 <style>
-* { box-sizing: border-box; }
+*{box-sizing:border-box}
 
-body {
-  margin: 0;
-  min-height: 100vh;
-  padding: 28px 16px;
-  display: grid;
-  place-items: center;
-  font-family: "Trebuchet MS", Arial, sans-serif;
-  color: #783b59;
+body{
+  margin:0;
+  min-height:100vh;
+  padding:28px 16px;
+  display:grid;
+  place-items:center;
+  font-family:"Trebuchet MS",Arial,sans-serif;
+  color:#783b59;
   background:
     radial-gradient(circle at 12% 12%,#fff 0 3px,transparent 4px),
     radial-gradient(circle at 88% 25%,#fff 0 4px,transparent 5px),
     linear-gradient(145deg,#fff4f8,#ffe1ed 55%,#ffd5e6);
-  background-size: 70px 70px,95px 95px,auto;
+  background-size:70px 70px,95px 95px,auto;
 }
 
-.hidden { display: none !important; }
+.hidden{display:none!important}
 
-.card, .countdown-card {
-  width: min(100%,470px);
-  padding: 28px 20px;
-  text-align: center;
-  border: 1px solid rgba(255,255,255,.9);
-  border-radius: 28px;
-  background: rgba(255,255,255,.82);
-  box-shadow: 0 18px 55px rgba(190,93,135,.18);
-  backdrop-filter: blur(8px);
-  overflow: hidden;
+.card,.countdown-card{
+  width:min(100%,470px);
+  padding:28px 20px;
+  text-align:center;
+  border:1px solid rgba(255,255,255,.9);
+  border-radius:28px;
+  background:rgba(255,255,255,.82);
+  box-shadow:0 18px 55px rgba(190,93,135,.18);
+  backdrop-filter:blur(8px);
+  overflow:hidden;
 }
 
-.top-label {
-  margin: 2px 0 14px;
-  color: #c66b91;
-  font-size: .76rem;
-  font-weight: 700;
-  letter-spacing: .22em;
-  text-transform: uppercase;
+.top-label{
+  margin:2px 0 14px;
+  color:#c66b91;
+  font-size:.76rem;
+  font-weight:700;
+  letter-spacing:.22em;
+  text-transform:uppercase;
 }
 
-.photo-wrap {
-  width: 100%;
-  aspect-ratio: 4/3;
-  overflow: hidden;
-  border: 6px solid #fff;
-  border-radius: 22px;
-  background: linear-gradient(135deg,#ffd8e8,#fff0f6);
-  box-shadow: 0 8px 24px rgba(179,91,130,.15);
+.photo-wrap{
+  width:100%;
+  aspect-ratio:4/3;
+  overflow:hidden;
+  border:6px solid #fff;
+  border-radius:22px;
+  background:linear-gradient(135deg,#ffd8e8,#fff0f6);
+  box-shadow:0 8px 24px rgba(179,91,130,.15);
 }
 
-.photo-wrap img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+.photo-wrap img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
 }
 
-.date {
-  display: inline-block;
-  margin: 22px 0 10px;
-  padding: 8px 17px;
-  border-radius: 999px;
-  background: #ffe3ee;
-  color: #b44f7b;
-  font-size: .9rem;
-  font-weight: 700;
-  letter-spacing: .12em;
+.date{
+  display:inline-block;
+  margin:22px 0 10px;
+  padding:8px 17px;
+  border-radius:999px;
+  background:#ffe3ee;
+  color:#b44f7b;
+  font-size:.9rem;
+  font-weight:700;
+  letter-spacing:.12em;
 }
 
-h1 {
-  margin: 5px 0 4px;
-  color: #d45d91;
-  font-family: Georgia,serif;
-  font-size: clamp(2.2rem,11vw,3.45rem);
-  line-height: 1.05;
+h1{
+  margin:5px 0 4px;
+  color:#d45d91;
+  font-family:Georgia,serif;
+  font-size:clamp(2.2rem,11vw,3.45rem);
+  line-height:1.05;
 }
 
-.name {
-  margin: 8px 0 12px;
-  color: #9e5274;
-  font-size: clamp(1.7rem,8vw,2.35rem);
-  font-weight: 800;
-  letter-spacing: .13em;
+.name{
+  margin:8px 0 12px;
+  color:#9e5274;
+  font-size:clamp(1.7rem,8vw,2.35rem);
+  font-weight:800;
+  letter-spacing:.13em;
 }
 
-.message {
-  max-width: 330px;
-  margin: 0 auto 20px;
-  color: #98677d;
-  font-size: .98rem;
-  line-height: 1.65;
+.message{
+  max-width:330px;
+  margin:0 auto 20px;
+  color:#98677d;
+  font-size:.98rem;
+  line-height:1.65;
 }
 
-.music-visual {
-  margin: 20px auto 12px;
-  width: 100%;
-  min-height: 66px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  border-radius: 18px;
-  background: linear-gradient(135deg,#fff0f6,#ffe4ef);
-  border: 1px solid #f9d4e3;
+.music-visual{
+  margin:20px auto 12px;
+  width:100%;
+  min-height:66px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:6px;
+  border-radius:18px;
+  background:linear-gradient(135deg,#fff0f6,#ffe4ef);
+  border:1px solid #f9d4e3;
 }
 
-.music-visual span {
-  display: block;
-  width: 5px;
-  height: 12px;
-  border-radius: 99px;
-  background: #d978a1;
-  animation: wave 1s ease-in-out infinite;
+.music-visual span{
+  display:block;
+  width:5px;
+  height:12px;
+  border-radius:99px;
+  background:#d978a1;
+  animation:wave 1s ease-in-out infinite;
 }
 
-.music-visual span:nth-child(2n) { animation-delay: .15s; }
-.music-visual span:nth-child(3n) { animation-delay: .3s; }
-.music-visual span:nth-child(4n) { animation-delay: .45s; }
-.music-visual span:nth-child(5n) { animation-delay: .6s; }
+.music-visual span:nth-child(2n){animation-delay:.15s}
+.music-visual span:nth-child(3n){animation-delay:.3s}
+.music-visual span:nth-child(4n){animation-delay:.45s}
+.music-visual span:nth-child(5n){animation-delay:.6s}
 
-@keyframes wave {
-  0%,100% { transform: scaleY(.55); opacity: .65; }
-  50% { transform: scaleY(2.7); opacity: 1; }
+@keyframes wave{
+  0%,100%{transform:scaleY(.55);opacity:.65}
+  50%{transform:scaleY(2.7);opacity:1}
 }
 
-.music-btn {
-  display: inline-block;
-  margin-top: 8px;
-  padding: 12px 24px;
-  border: none;
-  border-radius: 30px;
-  background: #d45d91;
-  color: white;
-  font-size: 15px;
-  font-weight: bold;
-  cursor: pointer;
-  box-shadow: 0 5px 15px rgba(190,93,135,.2);
+.music-btn{
+  display:inline-block;
+  margin-top:8px;
+  padding:12px 24px;
+  border:none;
+  border-radius:30px;
+  background:#d45d91;
+  color:white;
+  font-size:15px;
+  font-weight:bold;
+  cursor:pointer;
+  box-shadow:0 5px 15px rgba(190,93,135,.2);
 }
 
-.music-btn:hover {
-  background: #bd4d7e;
+.music-btn:hover{background:#bd4d7e}
+
+.footer{
+  margin:18px 0 0;
+  color:#c17a98;
+  font-size:.78rem;
+  letter-spacing:.08em;
 }
 
-.footer {
-  margin: 18px 0 0;
-  color: #c17a98;
-  font-size: .78rem;
-  letter-spacing: .08em;
-}
-
-.sparkles {
-  color: #e7a1bd;
-  letter-spacing: .45em;
-  font-size: 1.15rem;
+.sparkles{
+  color:#e7a1bd;
+  letter-spacing:.45em;
+  font-size:1.15rem;
 }
 
 /* COUNTDOWN */
 
-.countdown-card {
-  padding: 42px 20px;
+.countdown-card{
+  padding:42px 20px;
 }
 
-.countdown-icon {
-  font-size: 48px;
-  margin-bottom: 12px;
+.countdown-icon{
+  font-size:48px;
+  margin-bottom:12px;
 }
 
-.countdown-card h1 {
-  font-size: clamp(2rem,9vw,2.8rem);
+.countdown-card h1{
+  font-size:clamp(2rem,9vw,2.8rem);
 }
 
-.countdown-text {
-  color: #98677d;
-  line-height: 1.6;
-  margin: 15px auto 25px;
+.countdown-text{
+  color:#98677d;
+  line-height:1.6;
+  margin:15px auto 25px;
 }
 
-.timer {
-  display: flex;
-  justify-content: center;
-  gap: 10px;
-  margin: 25px 0;
+.timer{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  margin:25px 0;
 }
 
-.time-box {
-  flex: 1;
-  max-width: 85px;
-  padding: 17px 5px;
-  border-radius: 16px;
-  background: #ffe5ef;
+.time-box{
+  flex:1;
+  max-width:85px;
+  padding:17px 5px;
+  border-radius:16px;
+  background:#ffe5ef;
 }
 
-.time-box strong {
-  display: block;
-  color: #c34e80;
-  font-size: clamp(1.6rem,7vw,2.2rem);
+.time-box strong{
+  display:block;
+  color:#c34e80;
+  font-size:clamp(1.6rem,7vw,2.2rem);
 }
 
-.time-box small {
-  display: block;
-  margin-top: 5px;
-  color: #a46b83;
-  font-size: .7rem;
-  letter-spacing: .08em;
+.time-box small{
+  display:block;
+  margin-top:5px;
+  color:#a46b83;
+  font-size:.7rem;
+  letter-spacing:.08em;
 }
 
-.countdown-footer {
-  color: #c17a98;
-  font-size: .8rem;
-  letter-spacing: .1em;
+.countdown-footer{
+  color:#c17a98;
+  font-size:.8rem;
+  letter-spacing:.1em;
 }
 
-@media(min-width:600px) {
-  body { padding: 40px 20px; }
-  .card { padding: 28px 28px 30px; }
+@media(min-width:600px){
+  body{padding:40px 20px}
+  .card{padding:28px 28px 30px}
 }
 
-@media(prefers-reduced-motion:reduce) {
-  .music-visual span { animation: none; }
+@media(prefers-reduced-motion:reduce){
+  .music-visual span{animation:none}
 }
 </style>
 </head>
@@ -245,7 +243,7 @@ h1 {
 
   <p class="countdown-text">
     A special birthday surprise is waiting for you.
-    The celebration begins at midnight! ♡
+    The celebration begins soon! ♡
   </p>
 
   <div class="sparkles">✦ ✧ ✦</div>
@@ -275,7 +273,7 @@ h1 {
   </div>
 
   <p class="countdown-footer">
-    16 DECEMBER • 12:00 AM • PAKISTAN TIME
+    15 DECEMBER • 4:30 PM • PAKISTAN TIME
   </p>
 
 </main>
@@ -326,7 +324,7 @@ h1 {
 </main>
 
 
-<!-- MUSIC -->
+<!-- BIRTHDAY MUSIC -->
 
 <audio id="birthdayMusic" loop preload="auto">
   <source src="./HappyBirthday.mp3" type="audio/mpeg">
@@ -335,42 +333,47 @@ h1 {
 
 <script>
 
-// PAKISTAN TIME: UTC + 5 HOURS
+// =====================================
+// PAKISTAN TIME (UTC +5)
+// UNLOCK: 15 DECEMBER 2026, 4:30 PM
+// =====================================
 
-// Birthday unlock: 16 December 2026, 12:00 AM PKT
-// Equivalent UTC time: 15 December 2026, 7:00 PM
+const birthdayTime = Date.UTC(2026, 11, 15, 11, 30, 0);
 
-const birthdayTime = Date.UTC(2026, 11, 15, 19, 0, 0);
+const countdownScreen =
+  document.getElementById("countdownScreen");
 
-const countdownScreen = document.getElementById("countdownScreen");
-const birthdayScreen = document.getElementById("birthdayScreen");
+const birthdayScreen =
+  document.getElementById("birthdayScreen");
 
-const birthdayMusic = document.getElementById("birthdayMusic");
-const playButton = document.getElementById("playButton");
+const birthdayMusic =
+  document.getElementById("birthdayMusic");
+
+const playButton =
+  document.getElementById("playButton");
 
 let birthdayUnlocked = false;
 
 
 // SHOW BIRTHDAY PAGE
 
-function unlockBirthday() {
+function unlockBirthday(){
 
-  if (birthdayUnlocked) return;
+  if(birthdayUnlocked) return;
 
   birthdayUnlocked = true;
 
   countdownScreen.classList.add("hidden");
   birthdayScreen.classList.remove("hidden");
 
-  // Attempt automatic music playback.
-  birthdayMusic.play().then(() => {
+  // Try automatic music playback
+
+  birthdayMusic.play().then(()=>{
 
     playButton.classList.add("hidden");
 
-  }).catch(() => {
+  }).catch(()=>{
 
-    // Browser blocked autoplay.
-    // Show button so visitor can start music manually.
     playButton.classList.remove("hidden");
 
   });
@@ -378,24 +381,24 @@ function unlockBirthday() {
 }
 
 
-// COUNTDOWN FUNCTION
+// COUNTDOWN
 
-function updateCountdown() {
-
-  // Current time is compared using UTC timestamps.
-  // This ensures Pakistan's UTC+5 deadline is respected.
+function updateCountdown(){
 
   const now = Date.now();
+
   const difference = birthdayTime - now;
 
-  if (difference <= 0) {
+  if(difference <= 0){
 
     unlockBirthday();
     return;
 
   }
 
-  const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+  const days = Math.floor(
+    difference / (1000 * 60 * 60 * 24)
+  );
 
   const hours = Math.floor(
     (difference / (1000 * 60 * 60)) % 24
@@ -410,52 +413,53 @@ function updateCountdown() {
   );
 
   document.getElementById("days").textContent =
-    String(days).padStart(2, "0");
+    String(days).padStart(2,"0");
 
   document.getElementById("hours").textContent =
-    String(hours).padStart(2, "0");
+    String(hours).padStart(2,"0");
 
   document.getElementById("minutes").textContent =
-    String(minutes).padStart(2, "0");
+    String(minutes).padStart(2,"0");
 
   document.getElementById("seconds").textContent =
-    String(seconds).padStart(2, "0");
+    String(seconds).padStart(2,"0");
 
 }
 
 
-// PLAY MUSIC BUTTON
+// MANUAL MUSIC PLAY BUTTON
 
-playButton.addEventListener("click", () => {
+playButton.addEventListener("click",()=>{
 
-  birthdayMusic.play().then(() => {
+  birthdayMusic.play().then(()=>{
 
     playButton.classList.add("hidden");
 
-  }).catch((error) => {
+  }).catch((error)=>{
 
-    console.log("Music playback error:", error);
+    console.log("Music playback error:",error);
 
-    playButton.textContent = "Music could not be loaded";
+    playButton.textContent =
+      "Music could not be loaded";
 
   });
 
 });
 
 
-// CHECK WHEN PAGE OPENS
+// INITIALIZE
 
-function initializePage() {
+function initializePage(){
 
-  if (Date.now() >= birthdayTime) {
+  if(Date.now() >= birthdayTime){
 
     unlockBirthday();
 
-  } else {
+  }else{
 
     updateCountdown();
 
-    setInterval(updateCountdown, 1000);
+    setInterval(updateCountdown,1000);
 
   }
 
@@ -467,3 +471,4 @@ initializePage();
 
 </body>
 </html>
+
